@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://dysuica4erapm"
+
+[deps]
+
+files=["res://assets/localization/textos.pt_BR.translation", "res://assets/localization/textos.en.translation"]
+
+source_file="res://assets/localization/textos.csv"
+dest_files=["res://assets/localization/textos.pt_BR.translation", "res://assets/localization/textos.en.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

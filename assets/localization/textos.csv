@@ -1,0 +1,210 @@
+keys,pt_BR,en
+UI_TITLE,Solarpunk — Etapa 3: a vila,Solarpunk — Stage 3: the village
+UI_DAY,Dia {day},Day {day}
+UI_DATE,"Ano {year}, dia {day}","Year {year}, day {day}"
+UI_PAUSED,Pausado,Paused
+UI_SPEED,Velocidade {speed}x,Speed {speed}x
+UI_VIEW_NORMAL,Visão: normal,View: normal
+UI_CHRONICLE,Crônica: {text},Chronicle: {text}
+LAYER_FERTILITY,Mapa de calor: fertilidade,Heat map: fertility
+LAYER_MOISTURE,Mapa de calor: umidade,Heat map: moisture
+LAYER_POLLUTION,Mapa de calor: poluição,Heat map: pollution
+LAYER_VEGETATION,Mapa de calor: vegetação,Heat map: vegetation
+LAYER_BIODIVERSITY,Mapa de calor: biodiversidade,Heat map: biodiversity
+LAYER_LIGHT,Mapa de calor: luz,Heat map: light
+UI_STATS,Vegetação média: {veg}%   Poluição média: {pol}%,Average vegetation: {veg}%   Average pollution: {pol}%
+UI_HELP,Clique: plantar  Espaço: pausa  1-4: velocidade  N: +1 dia  Tab: camadas  WASD/roda: mover/zoom  F5/F9: salvar/carregar  F2: idioma,Click: plant  Space: pause  1-4: speed  N: +1 day  Tab: layers  WASD/wheel: move/zoom  F5/F9: save/load  F2: language
+UI_PLANTED,Semente plantada em ({x}; {y}),Seed planted at ({x}; {y})
+UI_SAVED,Jogo salvo,Game saved
+UI_LOADED,Jogo carregado,Game loaded
+UI_LANGUAGE,Idioma: português,Language: English
+CHRONICLE_FIRST_SEED,A primeira semente foi plantada.,The first seed was planted.
+CHRONICLE_FIRST_TREE,A primeira árvore cresceu no vale morto.,The first tree grew in the dead valley.
+CHRONICLE_RIVER_CLEAN,O rio chegou limpo à foz pela primeira vez.,The river reached its mouth clean for the first time.
+CMD_ERR_UNKNOWN,Comando desconhecido,Unknown command
+CMD_ERR_INVALID,Comando inválido,Invalid command
+CMD_ERR_OUT_OF_BOUNDS,Fora do mapa,Outside the map
+CMD_ERR_TOO_POLLUTED,O solo está poluído demais para plantar,The soil is too polluted to plant
+CMD_ERR_WATER,Não dá para plantar na água,You cannot plant on water
+CMD_ERR_BLOCKED,Aqui não dá: é rocha ou trilha,Not here: this is rock or trail
+CMD_ERR_ALREADY_GROWN,Já tem vegetação crescida aqui,Vegetation is already grown here
+SAVE_ERR_NO_FILE,Nenhum jogo salvo ainda,No saved game yet
+SAVE_ERR_CORRUPT,O arquivo de save está danificado,The save file is damaged
+SAVE_ERR_WRONG_GAME,Este arquivo não é um save deste jogo,This file is not a save from this game
+SAVE_ERR_NEWER_VERSION,Este save é de uma versão mais nova do jogo,This save is from a newer version of the game
+UI_FALLER,"{sentence}","{sentence}"
+UI_HP,Vida,Health
+UI_STAMINA,Fôlego,Stamina
+UI_ACHADOS,Achados: {n},Findings: {n}
+UI_BACKPACK,Sementes: {seeds}   Material contaminado: {tainted},Seeds: {seeds}   Tainted material: {tainted}
+UI_EMPENHO,Empenho {n},Effort {n}
+UI_CHOOSE_SUCCESSOR,Quem cai agora? Aperte 1; 2 ou 3.,Who falls now? Press 1; 2 or 3.
+UI_HELP_FIELD,WASD: andar  Clique: golpear (segure: Empenho)  Direito: plantar  E: interagir  Espaço: esquiva  P: pausa  1-4: velocidade  Tab: camadas,WASD: walk  Click: strike (hold: Effort)  Right: plant  E: interact  Space: dodge  P: pause  1-4: speed  Tab: layers
+SENTENCE,"Sou um {jeito} {oficio} que {origem}.","I am a {jeito} {oficio} who {origem}."
+JEITO_STUBBORN,teimoso,stubborn
+JEITO_CURIOUS,curioso,curious
+JEITO_GENTLE,gentil,gentle
+JEITO_CUNNING,astuto,cunning
+JEITO_BRUTE,bruto,brutish
+JEITO_DREAMER,sonhador,dreamy
+OFICIO_FIGHTER,lutador,fighter
+OFICIO_INVENTOR,inventor,inventor
+OFICIO_WANDERER,andarilho,wanderer
+OFICIO_TALKER,falante,talker
+ORIGIN_GUARD,era guarda das Velas e foi empurrado,was a Sail guard and got pushed
+ORIGIN_STORM,caiu numa tempestade com a asa quebrada,fell in a storm with a broken wing
+GOAL_GUARD,Descobrir quem me traiu,Find out who betrayed me
+GOAL_STORM,Voltar para casa,Get back home
+ENEMY_RUST_RAT,Rato-ferrugem,Rust rat
+ENEMY_SLUDGE_BOAR,Javali-de-lodo,Sludge boar
+ENEMY_SPITTER_TOAD,Sapo-cuspidor,Spitter toad
+UI_LOOT,+{n} material contaminado,+{n} tainted material
+UI_SEEDS_GAINED,+{n} semente(s),+{n} seed(s)
+UI_PURIFYING,Purificando o ninho: {p}%,Purifying the nest: {p}%
+UI_ACHADOS_GAINED,+{n} Achados,+{n} Findings
+UI_GRAVE_RECOVERED,"Você recuperou a mochila e {n} Achados do túmulo","You recovered the backpack and {n} Findings from the grave"
+UI_NOTHING_HERE,Nada para fazer aqui,Nothing to do here
+UI_NO_SEEDS,Sem sementes,No seeds
+UI_TOO_FAR,Longe demais,Too far
+UI_NO_STAMINA,Fôlego insuficiente,Not enough stamina
+CHRONICLE_NEST_PURIFIED,Um ninho de fauna mutada foi purificado.,A nest of mutated fauna was purified.
+CHRONICLE_RUIN_READ,Uma ruína dos Strata foi lida.,A Strata ruin was read.
+CHRONICLE_FALLER_DIED,"Morreu: {sentence}","Died: {sentence}"
+CHRONICLE_FALLER_LANDED,"Caiu do céu: {sentence}","Fell from the sky: {sentence}"
+DIARY_RUIN,Rumor: há uma ruína dos Strata em ({x}; {y}),Rumor: there is a Strata ruin at ({x}; {y})
+DIARY_NEST,Rumor: há um ninho em ({x}; {y}),Rumor: there is a nest at ({x}; {y})
+CMD_ERR_COOLDOWN,Ainda não dá,Not yet
+UI_GOAL,Objetivo: {goal},Goal: {goal}
+UI_GRAU,Grau {n},Grade {n}
+UI_DEATHS,Caídos mortos: {n},Fallen dead: {n}
+UI_SUCCESSOR_OPTION,{n}) {sentence}  [Vida {hp}  Fôlego {st}  Dano {dmg}],{n}) {sentence}  [Health {hp}  Stamina {st}  Damage {dmg}]
+UI_YOU_DIED,Você morreu. A mochila e metade dos Achados ficaram no túmulo.,You died. The backpack and half of the Findings stayed in the grave.
+VILLAGE_ERR_EXISTS,A vila já foi fundada,The village is already founded
+VILLAGE_ERR_NEAR_NEST,Perto demais de um ninho ativo,Too close to an active nest
+VILLAGE_ERR_NONE,Funde a vila primeiro (F),Found the village first (F)
+VILLAGE_ERR_OUTSIDE,Fora da vila,Outside the village
+VILLAGE_ERR_OCCUPIED,Já tem algo aqui,Something is already here
+VILLAGE_ERR_COST,Falta material no estoque da vila,The village stock is short of materials
+CHRONICLE_VILLAGE_FOUNDED,Uma vila foi fundada no vale.,A village was founded in the valley.
+CHRONICLE_FIRST_BUILDING,Primeira construção: {name}.,First building: {name}.
+UI_DEPOSITED,Guardou {n} no estoque e pegou {seeds} semente(s),Stored {n} and took {seeds} seed(s)
+UI_VILLAGE,Vila: material {t}   peças {p}   energia {e},Village: material {t}   parts {p}   energy {e}
+UI_BUILD_MODE,Construir: {name} ({cost})   B: trocar   Direito: pôr   Esc: sair,Build: {name} ({cost})   B: next   Right: place   Esc: leave
+UI_HELP_VILLAGE,F: fundar a vila aqui   B: construir,F: found the village here   B: build
+UI_BUILT,Construído: {name},Built: {name}
+BUILD_SOLAR_PANEL,Painel solar,Solar panel
+BUILD_WORKSHOP,Oficina,Workshop
+BUILD_CISTERN,Cisterna,Cistern
+BUILD_GREENHOUSE,Estufa,Greenhouse
+BUILD_FILTER,Filtro,Filter
+BUILD_WALL,Muro,Wall
+ITEM_TAINTED_MATERIAL,material,material
+ITEM_PARTS,peças,parts
+CHRONICLE_BUILDING_LOST,A fauna derrubou: {name}.,The fauna knocked down: {name}.
+CHRONICLE_RAID,{n} bichos do ninho atacaram a vila.,{n} creatures from the nest attacked the village.
+UI_RAID,Ataque! {n} bichos vêm do ninho para a vila,Raid! {n} creatures are coming from the nest
+VILLAGE_ERR_KNOWN,A vila já sabe isso,The village already knows that
+VILLAGE_ERR_GO_HEART,Vá até o coração da vila (a fogueira),Go to the village heart (the fire)
+VILLAGE_ERR_ACHADOS,Achados insuficientes,Not enough Findings
+VILLAGE_ERR_NO_TRADER,A caravana de Riverfield não está aqui,The Riverfield caravan is not here
+CHRONICLE_TAUGHT,"{sentence} ensinou à vila: {name}.","{sentence} taught the village: {name}."
+CHRONICLE_TRADER,A caravana de Riverfield chegou à vila.,The Riverfield caravan arrived at the village.
+CHRONICLE_VILLAGER_ARRIVED,{name} veio morar na vila.,{name} came to live in the village.
+CHRONICLE_VILLAGER_LEFT,{name} foi embora: faltou água ou comida.,{name} left: there was not enough water or food.
+CHRONICLE_UMBRA,A Umbra passou: a sombra de Solenne cobriu o vale.,The Umbra passed: the shadow of Solenne covered the valley.
+UI_UMBRA_SOON,Os ventos mudaram: a Umbra chega em {n} dias,The winds have changed: the Umbra arrives in {n} days
+UI_UMBRA_NOW,Sombra da Umbra,Umbra shadow
+UI_UMBRA_IN,Umbra em {n} dias,Umbra in {n} days
+UI_TEACH_MODE,Ensinar: {name} ({cost} Achados): {desc}   T: trocar   Enter: ensinar   Esc: sair,Teach: {name} ({cost} Findings): {desc}   T: next   Enter: teach   Esc: leave
+UI_TRADE_MODE,Trocar com Riverfield: {give} por {get}   G: trocar   Enter: aceitar   Esc: sair,Trade with Riverfield: {give} for {get}   G: next   Enter: accept   Esc: leave
+UI_TAUGHT,Ensinado: {name},Taught: {name}
+UI_TRADED,Troca feita,Trade done
+UI_PEOPLE,moradores {n},villagers {n}
+UI_HELP_VILLAGE2,B: construir   T: ensinar   G: trocar,B: build   T: teach   G: trade
+SKILL_COMPOSTING,Compostagem,Composting
+SKILL_COMPOSTING_DESC,a estufa dá mais sementes e aduba mais,the greenhouse gives more seeds and fertilizes more
+SKILL_SOLAR_TUNING,Ajuste solar,Solar tuning
+SKILL_SOLAR_TUNING_DESC,painéis geram 50% mais,panels make 50% more
+SKILL_WATER_WISDOM,Saber da água,Water wisdom
+SKILL_WATER_WISDOM_DESC,cisternas molham mais longe,cisterns water farther
+SKILL_STONE_WALLS,Muros de pedra,Stone walls
+SKILL_STONE_WALLS_DESC,muros levam metade do dano,walls take half damage
+ITEM_FOOD,comida,food
+ITEM_SEEDS,sementes,seeds
+HINT_GRAVE,Pegar o túmulo,Take the grave
+HINT_RUIN,Ler ruína dos Strata,Read the Strata ruin
+HINT_NEST,Segure: purificar ninho,Hold: purify nest
+HINT_HEART,Guardar mochila,Store backpack
+HINT_TREE,Colher sementes,Gather seeds
+HUD_HP,Vida,Health
+HUD_STAMINA,Fôlego,Stamina
+HUD_ACHADOS,{n} Achados,{n} Findings
+HUD_SEEDS,{n} sementes,{n} seeds
+HUD_MATERIAL,{n} material,{n} material
+HUD_VILLAGE,Vila,Village
+HUD_PARTS,{n} peças,{n} parts
+HUD_ENERGY,{n}/{max} energia,{n}/{max} energy
+HUD_FOOD,{n} comida,{n} food
+HUD_PEOPLE,{n} moradores,{n} villagers
+HUD_DATE,Ano {year} · dia {day},Year {year} · day {day}
+HUD_UMBRA_IN,Umbra em ~{n} dias,Umbra in ~{n} days
+HUD_UMBRA_NOW,A Umbra está passando,The Umbra is passing
+HUD_UMBRA_GONE,A Umbra já passou este ano,The Umbra has passed this year
+HUD_ACT_STRIKE,Golpe,Strike
+HUD_ACT_PLANT,Plantar,Plant
+HUD_ACT_DODGE,Esquiva,Dodge
+HUD_ACT_FOUND,Fundar vila,Found village
+HUD_ACT_BUILD,Construir,Build
+HUD_ACT_TEACH,Ensinar,Teach
+HUD_ACT_TRADE,Trocar,Trade
+HUD_ACT_MAP,Mapa,Map
+HUD_KEY_CLICK,Clique,Click
+HUD_KEY_RIGHT,Direito,Right
+HUD_KEY_SPACE,Espaço,Space
+HUD_F1,F1: todas as teclas,F1: all keys
+HUD_BUILD_TITLE,O que construir?,What to build?
+HUD_TEACH_TITLE,Ensinar à vila,Teach the village
+HUD_TRADE_TITLE,Caravana de Riverfield,Riverfield caravan
+HUD_DRAWER_HINT_BUILD,1-6: escolher   Direito: colocar   Esc: sair,1-6: choose   Right: place   Esc: leave
+HUD_DRAWER_HINT_PICK,Número: escolher   Esc: sair,Number: choose   Esc: leave
+HUD_COST_ACHADOS,{n} Achados,{n} Findings
+HUD_KNOWN,já sabe,known
+HUD_CAN_BUILD,Pode construir aqui,You can build here
+HUD_HELP_TITLE,Teclas,Keys
+HUD_HELP_BODY,"WASD: andar\nClique: golpe (segure para Empenho)\nDireito: plantar / colocar construção\nEspaço: esquiva\nE: interagir (segure no ninho)\nF: fundar a vila\nB: construir   T: ensinar   G: trocar\nP: pausa   1-4: velocidade\nTab: mapa de calor   Roda: zoom\nEsc: menu (salvar, carregar, opções)\nF5 / F9: salvar / carregar rápido   F2: idioma","WASD: walk\nClick: strike (hold for Effort)\nRight: plant / place building\nSpace: dodge\nE: interact (hold at the nest)\nF: found the village\nB: build   T: teach   G: trade\nP: pause   1-4: speed\nTab: heat map   Wheel: zoom\nEsc: menu (save, load, options)\nF5 / F9: quick save / load   F2: language"
+HUD_SUCCESSOR_TITLE,Quem cai agora?,Who falls now?
+HUD_SUCCESSOR_SUB,A mochila e metade dos Achados ficaram no túmulo.,The backpack and half of the Findings stayed in the grave.
+HUD_STATS,Vida {hp} · Fôlego {st} · Dano {dmg},Health {hp} · Stamina {st} · Damage {dmg}
+HUD_GOAL,Objetivo: {goal},Goal: {goal}
+DESC_SOLAR_PANEL,+2 energia por dia,+2 energy per day
+DESC_WORKSHOP,2 material viram 1 peça,2 material become 1 part
+DESC_CISTERN,Molha o chão; moradores bebem,Waters the soil; villagers drink
+DESC_GREENHOUSE,+1 semente e +2 comida,+1 seed and +2 food
+DESC_FILTER,Tira poluição em volta,Removes pollution around it
+DESC_WALL,Segura os ataques,Holds off raids
+UI_TITLE_SHORT,Solarpunk,Solarpunk
+MENU_SUBTITLE,protótipo da vila,village prototype
+MENU_CONTINUE,Continuar,Continue
+MENU_NEW,Novo jogo,New game
+MENU_LOAD,Carregar,Load
+MENU_SAVE,Salvar,Save
+MENU_OPTIONS,Opções,Options
+MENU_QUIT,Sair do jogo,Quit game
+MENU_RESUME,Voltar ao jogo,Resume
+MENU_TO_TITLE,Menu inicial,Main menu
+MENU_PAUSED,Pausado,Paused
+MENU_BACK,Voltar,Back
+MENU_HINT,Setas/mouse: escolher   Enter: confirmar   Esc: voltar,Arrows/mouse: choose   Enter: confirm   Esc: back
+MENU_SLOT_EMPTY,Espaço {n}: vazio,Slot {n}: empty
+MENU_SLOT,"Espaço {n}: ano {year}, dia {day}  ({when})","Slot {n}: year {year}, day {day}  ({when})"
+MENU_VOLUME,Volume: {n}%,Volume: {n}%
+MENU_FULLSCREEN,Tela cheia: {v},Fullscreen: {v}
+MENU_ON,sim,on
+MENU_OFF,não,off
+UI_SAVED_SLOT,Jogo salvo no espaço {n},Game saved in slot {n}
+UI_LOADED_SLOT,Jogo do espaço {n} carregado,Game from slot {n} loaded
+SAVE_ERR_WRITE,Não consegui gravar o save,Could not write the save
+PLACE_RIVERFIELD,Riverfield,Riverfield
+UI_ARRIVED,Você chegou a {place},You arrived at {place}
+UI_CARAVAN_LEFT,Uma caravana saiu de Riverfield rumo à vila,A caravan left Riverfield for the village
+HINT_TRADE_PLACE,Trocar com Riverfield,Trade with Riverfield

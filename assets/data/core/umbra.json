@@ -1,0 +1,10 @@
+{
+	"_comment": "A passagem da Umbra: a sombra de Solenne, levada pelos ventos (P2 = B). Uma vez por ano, numa data que varia, cruzando o vale numa direção sorteada.",
+	"base_day_of_year": 60,
+	"day_variation": 12,
+	"duration_days": 8,
+	"band_width": 0.45,
+	"min_light": 0.15,
+	"reach_cells": 48,
+	"warning_days": 3
+}

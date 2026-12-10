@@ -1,0 +1,82 @@
+{
+	"_comment": "Valores do mundo. Ajuste aqui, não no código. Todas as camadas vão de 0 a 1.",
+	"default_seed": 20261208,
+	"world": {
+		"_comment": "Mundo infinito em pedaços de chunk_size x chunk_size células. load_radius: pedaços criados em volta do caído e da vila. sim_radius: pedaços que rodam a ecologia todo dia. catch_up_days: quantos dias um pedaço que dormiu recupera ao acordar.",
+		"chunk_size": 32,
+		"load_radius": 2,
+		"sim_radius": 1,
+		"catch_up_days": 20,
+		"regions": ["res://world/regioes/inicio.tscn"]
+	},
+	"worldgen": {
+		"_comment": "Gerador dos pedaços que não foram pintados à mão. Rios: onde o ruído fica perto de zero. Rocha: onde o ruído de rocha passa de rock_above. calm_radius: área livre em volta da chegada.",
+		"river_frequency": 0.012,
+		"river_width": 0.06,
+		"rock_frequency": 0.035,
+		"rock_above": 0.42,
+		"lake_frequency": 0.02,
+		"lake_below": -0.55,
+		"calm_radius": 12
+	},
+	"initial": {
+		"fertility": 0.2,
+		"moisture": 0.1,
+		"pollution": 0.35,
+		"vegetation": 0.0,
+		"biodiversity": 0.0,
+		"light": 1.0
+	},
+	"initial_variation": { "fertility": 0.1, "pollution": 0.1 },
+	"river": {
+		"_comment": "O rio desce de norte a sul. A nascente é uma ruína dos Strata que ainda vaza.",
+		"enabled": true,
+		"start_margin": 0.3,
+		"wander_chance": 0.35,
+		"water_pollution": 0.8
+	},
+	"ecology": {
+		"_comment": "Regras diárias (EcologySystem). saúde = base + umidade*peso + fertilidade*peso - poluição*peso",
+		"source_pollution": 0.9,
+		"river_flow": 0.5,
+		"moisture_diffusion": 0.25,
+		"pollution_diffusion": 0.02,
+		"pollution_decay": 0.0003,
+		"evaporation": 0.03,
+		"shade": 0.6,
+		"rain": 0.003,
+		"growth_rate": 0.03,
+		"capacity_scale": 2.0,
+		"health_base": 0.05,
+		"health_moisture": 0.6,
+		"health_fertility": 0.6,
+		"health_pollution": 0.5,
+		"death_below": 0.02,
+		"mature_at": 0.6,
+		"plant_cleaning": 0.005,
+		"tree_cleaning": 0.01,
+		"tree_moisture": 0.002,
+		"tree_fertility": 0.01,
+		"tree_fertility_cap": 0.6,
+		"spread_chance": 0.06,
+		"seedling": 0.1,
+		"seedling_max_pollution": 0.6,
+		"biodiversity_rate": 0.01,
+		"river_clean_below": 0.25,
+		"water_mixing": 0.3,
+		"dark_growth": 0.3
+	},
+	"calendar": { "days_per_year": 120 },
+	"time": {
+		"_comment": "D41 (10/12): 1 dia = 1,75 min em 1x para começar; o valor final sai dos testes. Teclas 1-4 aceleram.",
+		"seconds_per_day": 105.0,
+		"tick_seconds": 0.05,
+		"speeds": [0, 1, 3, 10],
+		"start_speed": 1,
+		"max_days_per_frame": 4
+	},
+	"commands": {
+		"plant": { "vegetation_added": 0.35, "max_pollution": 0.85, "max_vegetation": 0.9 }
+	},
+	"view": { "tile_size": 32, "camera_speed": 320, "zoom_levels": [0.25, 0.5, 1.0, 2.0] }
+}

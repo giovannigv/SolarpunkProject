@@ -1,0 +1,35 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://src/presentation/main.gd" id="1_main"]
+[ext_resource type="Script" path="res://src/presentation/grid_view.gd" id="2_grid"]
+[ext_resource type="Script" path="res://src/presentation/field_view.gd" id="3_field"]
+[ext_resource type="Script" path="res://src/presentation/hud.gd" id="4_hud"]
+[ext_resource type="Script" path="res://src/presentation/village_view.gd" id="5_village"]
+[ext_resource type="Script" path="res://src/presentation/world/world_view.gd" id="6_world"]
+[ext_resource type="Script" path="res://src/presentation/settlement_view.gd" id="7_places"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_main")
+
+[node name="WorldView" type="Node2D" parent="."]
+script = ExtResource("6_world")
+
+[node name="GridView" type="Node2D" parent="."]
+script = ExtResource("2_grid")
+
+[node name="VillageView" type="Node2D" parent="."]
+script = ExtResource("5_village")
+
+[node name="SettlementView" type="Node2D" parent="."]
+script = ExtResource("7_places")
+
+[node name="Profundidade" type="Node2D" parent="."]
+y_sort_enabled = true
+
+[node name="FieldView" type="Node2D" parent="."]
+script = ExtResource("3_field")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+
+[node name="Hud" type="CanvasLayer" parent="."]
+script = ExtResource("4_hud")

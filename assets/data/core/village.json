@@ -1,0 +1,64 @@
+{
+	"_comment": "Etapa 3: a vila. Distâncias em células. Custos tirados do estoque da vila (deposite a mochila no coração da vila com E).",
+	"found": { "min_distance_from_nest": 8, "radius": 6, "start_stock": { "tainted_material": 3 } },
+	"build_reach": 2.5,
+	"deposit_keys": ["tainted_material", "parts"],
+	"buildings": {
+		"solar_panel": {
+			"name_key": "BUILD_SOLAR_PANEL", "cost": { "tainted_material": 3 },
+			"energy_output": 2.0, "max_hp": 6
+		},
+		"workshop": {
+			"name_key": "BUILD_WORKSHOP", "cost": { "tainted_material": 4 },
+			"energy_use": 1.0, "convert_from": "tainted_material", "convert_amount": 2, "convert_to": "parts", "max_hp": 10
+		},
+		"cistern": {
+			"name_key": "BUILD_CISTERN", "cost": { "tainted_material": 2, "parts": 1 },
+			"radius": 3, "moisture": 0.03, "max_hp": 8
+		},
+		"greenhouse": {
+			"name_key": "BUILD_GREENHOUSE", "cost": { "tainted_material": 2, "parts": 2 },
+			"energy_use": 1.0, "seeds_per_day": 1, "food_per_day": 2, "radius": 1, "fertility": 0.01, "max_hp": 6
+		},
+		"filter": {
+			"name_key": "BUILD_FILTER", "cost": { "tainted_material": 3, "parts": 2 },
+			"energy_use": 1.0, "radius": 3, "cleaning": 0.02, "max_hp": 8
+		},
+		"wall": {
+			"name_key": "BUILD_WALL", "cost": { "tainted_material": 1 },
+			"max_hp": 12
+		}
+	},
+	"build_order": ["solar_panel", "workshop", "cistern", "greenhouse", "filter", "wall"],
+	"energy_cap": 10.0,
+	"raids": {
+		"_comment": "A fauna do ninho ativo ataca a vila. Contagem = base + poluição média da vila (0 a 1) x bônus.",
+		"first_after_days": 6, "every_days": 8, "base_count": 2, "pollution_bonus": 3,
+		"table": ["rust_rat", "rust_rat", "sludge_boar", "spitter_toad"]
+	},
+	"villagers": {
+		"_comment": "Moradores com 'utility AI': cada construção anuncia o que oferece e o morador escolhe a de maior peso.",
+		"one_per_buildings": 2, "max": 12, "speed": 2.0,
+		"hunger_per_day": 0.2, "thirst_per_day": 0.25, "leave_at": 1.0,
+		"weights": { "drink": 1.2, "eat": 1.0, "plant": 0.35, "work": 0.3, "wander": 0.05 },
+		"rest_seconds": 2.0,
+		"names": ["Ana", "Bento", "Cida", "Davi", "Elis", "Faro", "Gabi", "Hugo", "Iara", "Joca", "Lia", "Miro"]
+	},
+	"skills": {
+		"_comment": "Ensinar: gastar Achados no coração da vila. Fica para sempre, mesmo quando o caído morre (D18).",
+		"composting": { "name_key": "SKILL_COMPOSTING", "desc_key": "SKILL_COMPOSTING_DESC", "cost": 4 },
+		"solar_tuning": { "name_key": "SKILL_SOLAR_TUNING", "desc_key": "SKILL_SOLAR_TUNING_DESC", "cost": 5 },
+		"water_wisdom": { "name_key": "SKILL_WATER_WISDOM", "desc_key": "SKILL_WATER_WISDOM_DESC", "cost": 3 },
+		"stone_walls": { "name_key": "SKILL_STONE_WALLS", "desc_key": "SKILL_STONE_WALLS_DESC", "cost": 6 }
+	},
+	"skill_order": ["water_wisdom", "composting", "solar_tuning", "stone_walls"],
+	"trade": {
+		"_comment": "Riverfield manda uma caravana de tempos em tempos. Ela fica alguns dias no coração da vila.",
+		"first_after_days": 4, "every_days": 10, "stays_days": 3,
+		"deals": [
+			{ "give": { "tainted_material": 3 }, "get": { "parts": 1 } },
+			{ "give": { "food": 3 }, "get": { "seeds": 3 } },
+			{ "give": { "parts": 2 }, "get": { "tainted_material": 5 } }
+		]
+	}
+}

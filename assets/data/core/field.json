@@ -1,0 +1,81 @@
+{
+	"_comment": "Etapa 2: o caído, o combate e a sucessão. Distâncias em células (1 célula = 32 px). Tempos em segundos. O passo (tick) fica em world.json, time.tick_seconds.",
+	"decision_every_ticks": 10,
+	"faller": {
+		"max_hp": 10,
+		"max_stamina": 10,
+		"speed": 3.2,
+		"water_speed_factor": 0.45,
+		"stamina_regen": 2.5,
+		"stamina_regen_delay": 0.8,
+		"hp_regen": 0.1,
+		"hp_regen_delay": 6.0,
+		"interact_reach": 1.6,
+		"plant_reach": 1.6,
+		"start_backpack": { "seeds": 6 }
+	},
+	"weapon": {
+		"_comment": "Bastão de cobre. Dano = dano - Grau do alvo; cada estágio de Empenho baixa 1 Grau e custa Fôlego.",
+		"id": "copper_staff",
+		"damage": 3,
+		"reach": 1.4,
+		"arc_degrees": 120,
+		"cooldown": 0.45,
+		"empenho_stage_cost": 2,
+		"empenho_max_stages": 3,
+		"empenho_stage_seconds": 0.35
+	},
+	"dodge": { "distance": 2.2, "duration": 0.2, "cost": 3, "cooldown": 0.6 },
+	"enemies": {
+		"_comment": "Nomes provisórios (a aparência e o nome do 1º inimigo vão a voto no Instagram).",
+		"rust_rat": {
+			"name_key": "ENEMY_RUST_RAT", "max_hp": 4, "grau": 0, "speed": 3.6,
+			"aggro": 5.0, "reach": 0.9, "windup": 0.35, "cooldown": 0.8, "damage": 1,
+			"loot": { "tainted_material": 1 }, "spit_pollution": 0.0
+		},
+		"sludge_boar": {
+			"name_key": "ENEMY_SLUDGE_BOAR", "max_hp": 9, "grau": 2, "speed": 2.2,
+			"aggro": 4.5, "reach": 1.1, "windup": 0.7, "cooldown": 1.4, "damage": 3,
+			"loot": { "tainted_material": 3 }, "spit_pollution": 0.0
+		},
+		"spitter_toad": {
+			"name_key": "ENEMY_SPITTER_TOAD", "max_hp": 5, "grau": 1, "speed": 1.4,
+			"aggro": 6.0, "reach": 3.2, "windup": 0.9, "cooldown": 2.0, "damage": 2,
+			"loot": { "tainted_material": 2 }, "spit_pollution": 0.08
+		}
+	},
+	"nest": {
+		"grau": 3,
+		"spawn_every": 9.0,
+		"max_alive": 4,
+		"spawn_table": ["rust_rat", "rust_rat", "spitter_toad", "sludge_boar"],
+		"polluted_spawn_bonus": 0.5,
+		"purify_seconds": 6.0,
+		"purify_stamina_per_second": 1.5,
+		"purify_radius": 4,
+		"purify_cleaning": 0.5,
+		"pollution_radius": 3,
+		"pollution_level": 0.75
+	},
+	"rewards": {
+		"achados_purify_nest": 5,
+		"achados_read_ruin": 3,
+		"death_keep_fraction": 0.5
+	},
+	"seeds": { "harvest_from_mature": 1, "harvest_cooldown_days": 3 },
+	"successors": {
+		"choices": 3,
+		"first_origin": "guard",
+		"jeitos": ["stubborn", "curious", "gentle", "cunning", "brute", "dreamer"],
+		"oficios": {
+			"fighter": { "max_hp": 3, "damage": 1 },
+			"inventor": { "max_stamina": 2, "purify_speed": 0.3 },
+			"wanderer": { "speed": 0.6, "max_stamina": 2 },
+			"talker": { "max_hp": 1, "achados_bonus": 1 }
+		},
+		"origins": {
+			"guard": { "phrase_key": "ORIGIN_GUARD", "goal_key": "GOAL_GUARD", "bonus": { "damage": 1 } },
+			"storm": { "phrase_key": "ORIGIN_STORM", "goal_key": "GOAL_STORM", "bonus": { "speed": 0.4 } }
+		}
+	}
+}

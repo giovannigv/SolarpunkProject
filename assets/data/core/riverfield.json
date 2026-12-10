@@ -1,0 +1,21 @@
+{
+	"_comment": "B2: Riverfield no mapa. Células do mundo (32 px). cell = canto de cima à esquerda do desenho; size = tamanho do desenho em células; solid = parte de baixo que bloqueia (padrão: largura toda x 2 linhas). A região é pintada em world/regioes/inicio.tscn.",
+	"riverfield": {
+		"id": "riverfield",
+		"name_key": "PLACE_RIVERFIELD",
+		"center": [20, 105],
+		"radius": 14,
+		"trade_spot": [23.0, 106.8],
+		"trade_reach": 2.5,
+		"caravan": { "speed": 6.0 },
+		"buildings": [
+			{ "type": "rf_assembleia", "cell": [14, 97], "size": [4, 3] },
+			{ "type": "rf_casa_1", "cell": [19, 96], "size": [3, 3] },
+			{ "type": "rf_casa_2", "cell": [11, 103], "size": [3, 3] },
+			{ "type": "rf_barraca_troca", "cell": [22, 104], "size": [2, 2] },
+			{ "type": "rf_casa_3", "cell": [16, 110], "size": [3, 3] },
+			{ "type": "rf_moinho", "cell": [25, 110], "size": [2, 4], "solid": [2, 2] },
+			{ "type": "rf_porto", "cell": [30, 105], "size": [4, 2], "solid": [0, 0] }
+		]
+	}
+}
